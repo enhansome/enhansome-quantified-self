@@ -1,6 +1,6 @@
 # Awesome Quantified Self with stars
 
-# [<img src="https://cdn.rawgit.com/willempienaar/awesome-quantified-self/master/awesome-quantified-self.png">](https://github.com/willempienaar/awesome-quantified-self) ⭐ 2,820 | 🐛 53 | 📅 2026-07-06
+# [<img src="https://cdn.rawgit.com/willempienaar/awesome-quantified-self/master/awesome-quantified-self.png">](https://github.com/willempienaar/awesome-quantified-self) ⭐ 2,831 | 🐛 52 | 📅 2026-07-06
 
 > Carefully curated list of awesome Quantified Self resources.
 
@@ -69,8 +69,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Aggregators & Dashboards
 
-* [BiomarkerDash](https://github.com/NoTranslationLayer/biomarkerdash) ⭐ 26 | 🐛 5 | 🌐 Python | 📅 2023-11-17 - Simple dashboard to visualize trends in bloodwork biomarkers.
-* [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) ⭐ 25 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-03 - Biomarker analyzer that extracts lab results from PDFs, converts units, and visualizes trends.
+* [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) ⭐ 26 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-17 - Biomarker analyzer that extracts lab results from PDFs, converts units, and visualizes trends.
+* [BiomarkerDash](https://github.com/NoTranslationLayer/biomarkerdash) ⭐ 25 | 🐛 5 | 🌐 Python | 📅 2023-11-17 - Simple dashboard to visualize trends in bloodwork biomarkers.
 * [Apple Health](http://www.apple.com/ios/health/) - Multi-purpose tracking platform for Apple devices. Tracks activities, sleep, nutrition, mindfulness, and other metrics.
 * [Google Fit](https://www.google.com/fit) - Open ecosystem to store, access, and manage fitness data (Android).
 * [Gyroscope](https://gyrosco.pe/) - Quantified Self health dashboard (web, iOS, & Android).
@@ -176,7 +176,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Sleep
 
-* [AirwayLab](https://github.com/airwaylab-app/airwaylab) ⭐ 49 | 🐛 6 | 🌐 TypeScript | 📅 2026-08-13 - Browser-based PAP therapy analysis with flow limitation scoring and an oximetry pipeline. All processing runs locally (Web).
+* [AirwayLab](https://github.com/airwaylab-app/airwaylab) ⭐ 50 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-23 - Browser-based PAP therapy analysis with flow limitation scoring and an oximetry pipeline. All processing runs locally (Web).
 * [Sleep as Android](http://sleep.urbandroid.org/) - Full featured sleep tracker with wearable integration (Android).
 * [Sleep Cycle](https://www.sleepcycle.com/) - Intelligent alarm clock and sleep tracker (iOS & Android).
 * [Pillow](https://neybox.com/pillow/) - Track your sleep from your Apple Watch or iPhone (iOS).
@@ -202,9 +202,9 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Wealth
 
-* [Firefly III](https://github.com/firefly-iii/firefly-iii) ⭐ 25,392 | 🐛 152 | 🌐 PHP | 📅 2026-12-02 - A free and open source personal finance manager
-* [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) ⭐ 6,193 | 🐛 17 | 🌐 Go | 📅 2026-12-01 - A lightweight, self-hosted personal finance and bookkeeping app.
-* [Ledger](https://github.com/ledger/ledger) ⭐ 6,079 | 🐛 48 | 🌐 C++ | 📅 2026-12-02 - Simple but powerful command line accounting.
+* [Firefly III](https://github.com/firefly-iii/firefly-iii) ⭐ 25,635 | 🐛 166 | 🌐 PHP | 📅 2027-01-01 - A free and open source personal finance manager
+* [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) ⭐ 6,363 | 🐛 15 | 🌐 Go | 📅 2027-01-01 - A lightweight, self-hosted personal finance and bookkeeping app.
+* [Ledger](https://github.com/ledger/ledger) ⭐ 6,095 | 🐛 62 | 🌐 C++ | 📅 2026-12-27 - Simple but powerful command line accounting.
 * [Personal Capital](https://www.personalcapital.com/) - Financial software and wealth management.
 * [You Need A Budget (YNAB)](http://www.youneedabudget.com/) - Personal home budget software.
 * [GNU Cash](https://www.gnucash.org/) - Personal and small-business financial-accounting software.
@@ -242,22 +242,22 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 * [Wellness FX](https://www.wellnessfx.com/) - Blood analysis and health checkup.
 * [Human API](http://humanapi.co/) - Health data integration platform.
 * [FoundMyFitness](https://www.foundmyfitness.com/genetics) - Comprehensive genetic report from on self-uploaded genetic data.
-* [DNA Claude Analysis](https://github.com/shmlkv/dna-claude-analysis) ⭐ 61 | 🐛 0 | 🌐 Python | 📅 2026-03-04 - Interactive personal genome analysis toolkit using Claude Code. Analyzes raw DNA data from 23andMe, AncestryDNA, and others across 17 categories including health risks, pharmacogenomics, nutrition, and longevity.
+* [DNA Claude Analysis](https://github.com/shmlkv/dna-claude-analysis) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-03-04 - Interactive personal genome analysis toolkit using Claude Code. Analyzes raw DNA data from 23andMe, AncestryDNA, and others across 17 categories including health risks, pharmacogenomics, nutrition, and longevity.
 
 ## Open Source Projects
 
-* [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,638 | 🐛 26 | 🌐 Rust | 📅 2026-12-02 - 24/7 local screen and audio recording with AI-powered search. Captures everything you see, say, and hear for personal analytics and lifelogging.
-* [Datasette](https://github.com/simonw/datasette) ⭐ 11,738 | 🐛 654 | 🌐 Python | 📅 2026-12-02 - An open source multi-tool for exploring and publishing data.
-* [Timelinize](https://github.com/timelinize/timelinize) ⭐ 3,722 | 🐛 56 | 🌐 Go | 📅 2026-05-22 - A data aggregation and and timeline visualization tool.
-* [HumanProgrammingInterface](https://github.com/karlicoss/HPI) ⭐ 1,655 | 🐛 23 | 🌐 Python | 📅 2026-12-02 - Unify, acces and interact with all of your personal data.
-* [Memacs](https://github.com/novoid/Memacs) ⭐ 1,118 | 🐛 20 | 🌐 Python | 📅 2026-11-06 - Visualize your life in Orgmode.
-* [Me API](https://github.com/danfang/me-api) ⭐ 841 | 🐛 5 | 🌐 JavaScript | 📅 2024-03-29 - An extensible, personal API with custom integrations.
+* [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,935 | 🐛 14 | 🌐 Rust | 📅 2026-12-31 - 24/7 local screen and audio recording with AI-powered search. Captures everything you see, say, and hear for personal analytics and lifelogging.
+* [Datasette](https://github.com/simonw/datasette) ⭐ 11,875 | 🐛 747 | 🌐 Python | 📅 2026-12-24 - An open source multi-tool for exploring and publishing data.
+* [Timelinize](https://github.com/timelinize/timelinize) ⭐ 3,741 | 🐛 57 | 🌐 Go | 📅 2026-05-22 - A data aggregation and and timeline visualization tool.
+* [HumanProgrammingInterface](https://github.com/karlicoss/HPI) ⭐ 1,660 | 🐛 23 | 🌐 Python | 📅 2026-12-29 - Unify, acces and interact with all of your personal data.
+* [Memacs](https://github.com/novoid/Memacs) ⭐ 1,120 | 🐛 17 | 🌐 Python | 📅 2026-12-27 - Visualize your life in Orgmode.
+* [Me API](https://github.com/danfang/me-api) ⭐ 842 | 🐛 5 | 🌐 JavaScript | 📅 2024-03-29 - An extensible, personal API with custom integrations.
 * [TimelineBuilder](https://github.com/facebookresearch/personal-timeline) ⚠️ Archived - A data aggregation and and timeline visualization tool by Facebook.
-* [ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ⭐ 233 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01 - Self-hosted CLI that reads BLE smart scales (23 brands), calculates body composition (fat %, muscle, BMR, etc.), and exports to Garmin Connect, MQTT, InfluxDB, Webhook, and Ntfy. [Website](https://blescalesync.dev).
-* [Chronicle](https://github.com/chronicle-app/chronicle-etl) ⭐ 202 | 🐛 29 | 🌐 Ruby | 📅 2024-05-02 - A CLI toolkit for extracting and working with your digital history.
-* [GitStory](https://github.com/pankajkumardev/gitstory-2025) ⭐ 177 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Generates a "Spotify Wrapped" style visual summary of your yearly GitHub contribution activity.
-* [Longevity World Cup](https://github.com/nopara73/LongevityWorldCup) ⭐ 28 | 🐛 170 | 🌐 C# | 📅 2026-12-02 - Open source healthspan competition platform with biological age calculators, athlete profiles, and public leaderboards.
-* [lifeos-cli](https://github.com/liujuanjuan1984/lifeos-cli) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Terminal-native LifeOS for personal workflows, habits, and timelogs.
+* [ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ⭐ 257 | 🐛 25 | 🌐 TypeScript | 📅 2027-01-01 - Self-hosted CLI that reads BLE smart scales (23 brands), calculates body composition (fat %, muscle, BMR, etc.), and exports to Garmin Connect, MQTT, InfluxDB, Webhook, and Ntfy. [Website](https://blescalesync.dev).
+* [Chronicle](https://github.com/chronicle-app/chronicle-etl) ⭐ 203 | 🐛 29 | 🌐 Ruby | 📅 2024-05-02 - A CLI toolkit for extracting and working with your digital history.
+* [GitStory](https://github.com/pankajkumardev/gitstory-2025) ⭐ 180 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Generates a "Spotify Wrapped" style visual summary of your yearly GitHub contribution activity.
+* [Longevity World Cup](https://github.com/nopara73/LongevityWorldCup) ⭐ 28 | 🐛 188 | 🌐 C# | 📅 2027-01-02 - Open source healthspan competition platform with biological age calculators, athlete profiles, and public leaderboards.
+* [lifeos-cli](https://github.com/liujuanjuan1984/lifeos-cli) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2027-01-01 - Terminal-native LifeOS for personal workflows, habits, and timelogs.
 * [QS-Schema](https://github.com/QS-Schema/qs-schema) ⭐ 2 | 🐛 4 | 📅 2023-08-05 - Open schemes for QS applications.
 * [shenas](https://github.com/shenas-org/shenas) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-08-18 - Local-first personal analytics platform that ingests health, finance, and activity data into a per-user DuckDB; raw data stays on your device and models train via federated learning.
 * [PGIS](https://github.com/chukwumaonyeije/pgis-manus-skill#readme) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-02-25 - Open-source decision-support framework for optimizing endurance training while managing Type 2 diabetes, integrating CGM, HRV, sleep, and training load data.
@@ -273,4 +273,4 @@ To the extent possible under law, [Willem Pienaar](https://github.com/willempien
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
